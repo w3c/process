@@ -5709,10 +5709,10 @@ Appendix C: Changes</h2>
 	<em>This section is non-normative.</em>
 
 <h3 id=changes-since-2025 class=no-num>
-Changes since the <a href="https://www.w3.org/policies/process/20231103/">18 August 2025 Process</a></h3>
+Changes since the <a href="https://www.w3.org/policies/process/20250818/">18 August 2025 Process</a></h3>
 
 	<p>This document is based on the <a href="https://www.w3.org/policies/process/20250818/">18 August 2025 Process</a>.
-	A <a href="https://github.com/w3c/process/issues?q=milestone%3A%22Process+Next%22+is%3Aclosed">list of issues addressed</a>,
+	A <a href="https://github.com/w3c/process/issues?q=milestone%3A%22Process+2027%22+is%3Aclosed">list of issues addressed</a>,
 	a <a href="https://services.w3.org/htmldiff?doc1=&amp;doc2=https%3A%2F%2Fwww.w3.org%2Fpolicies%2Fprocess%2Fdrafts%2F">diff from that version of the Process to this latest version</a>,
 	as well as
 	a <a href="https://github.com/w3c/process/compare/p2025...main">detailed log of all changes since then</a>
