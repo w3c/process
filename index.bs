@@ -5777,6 +5777,13 @@ Changes since the <a href="https://www.w3.org/policies/process/20231103/">18 Aug
 					(See <a href="https://github.com/w3c/process/issues/1018">Issue 1018</a>)
 			</ul>
 
+		<dt>Chanegs to Chartering
+		<dd>
+			<ul>
+				<li>Remove the requirement for charters to include the Team's time commitment
+					(See <a href="https://github.com/w3c/process/issues/1195">Issue 1195</a>
+			</ul>
+
 		<dt>Changes relating to the Advisory Committee
 		<dd>
 			<ul>
