@@ -1091,6 +1091,24 @@ Expectations for Elected Groups Participants</h5>
 	Participation in the TAG or AB is afforded to the specific individuals elected or appointed to those positions,
 	and a participant's seat <em class="rfc2119">must not</em> be delegated to any other person.
 
+<h5 id="AB-TAG-nonparticipation">
+Failing to Participate</h5>
+
+	Participants in the [=AB=] and [=TAG=] are expected to actively engage in the work of their group.
+	If an [=AB=] or [=TAG=] participant hasn't participated in group meetings for at least two months,
+	without informing the Chairs or Staff Contact, <a href=#seat-vacated-for-nonparticipation>their seat is vacated</a>.
+
+	Before this occurs, a Chair or the Staff Contact should attempt to reach the participant
+	to seek ways to help them participate more.
+
+	If the participant does not engage with such attempted communication, a
+	Chair (or Staff Contact, if a Chair is the person concerned) notifies the
+	participant in writing, asking them to resume participation or resign. If they participate in a group
+	meeting within the next four weeks, their seat is not vacated.
+	The group resolves by secret ballot with a two-thirds majority
+	(the concerned participant should be excluded from the ballot and the
+	count) to declare the seat vacant.
+
 <h5 id="AB-TAG-constraints">
 Elected Groups Participation Constraints</h5>
 
@@ -1317,6 +1335,10 @@ Elected Groups Vacated Seats</h5>
 		<li>
 			an Advisory Board or TAG participant changes affiliations
 			such that the <a href="#AB-TAG-constraints">Advisory Board and TAG participation constraints</a> are no longer met,
+			or
+
+		<li id=seat-vacated-for-nonparticipation>
+			they haven't participated in group meetings for at least two months, without informing the Chairs or Staff Contact [[#AB-TAG-nonparticipation]],
 			or
 
 		<li>
