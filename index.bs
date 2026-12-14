@@ -1105,7 +1105,8 @@ Failing to Participate</h5>
 	Chair (or Staff Contact, if a Chair is the person concerned) notifies the
 	participant in writing, asking them to resume participation or resign. If they participate in a group
 	meeting within the next four weeks, their seat is not vacated.
-	The group resolves by secret ballot with a two-thirds majority
+	If not, the group <em class="rfc2119"must</em> hold a secret ballot on the participant's removal,
+	which takes effect if voted by a two-thirds majority of votes exercisable.
 	(the concerned participant should be excluded from the ballot and the
 	count) to declare the seat vacant.
 
