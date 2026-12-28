@@ -5345,7 +5345,7 @@ Process Experimentation</h2>
 <h3 id="experiment-notification">
 Notification</h3>
 
-	The Advisory Boards <em class=rfc2119>must</em> notify the Membership and public
+	The Advisory Board <em class=rfc2119>must</em> notify the Membership and public
 	of its decision to authorize a Process Experiment 
 	no less than three weeks before the planned start of the experiment. 
 	Provided the experiment remains within <a href="#experiment-scope">scope limitations</a>, 
