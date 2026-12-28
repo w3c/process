@@ -1328,6 +1328,20 @@ Elected Groups Vacated Seats</h5>
 			their term ends.
 	</ul>
 
+	Additionally, a [=TAG=] participant's seat is also vacated when they haven't
+	 participated in group meetings for at least two months, without informing
+	 the Chairs or Staff Contact. During this time, a Chair or the Staff Contact
+	 should attempt to reach the participant to seek ways to help them
+	 participate more.
+
+    If the [=TAG=] participant does not engage with attempted communication, a
+    Chair (or Staff Contact, if a Chair is the person concerned) notifies the
+    participant in writing, asking them to resume participation or resign. If they participate in a group
+     meeting within the next four weeks, their seat is not vacated.
+     The group resolves by secret ballot with a two-thirds majority
+     (the concerned participant should be excluded from the ballot and the
+     count) to declare the seat vacant.
+
 	If a participant changes affiliation,
 	but the <a href="#AB-TAG-constraints">participation constraints</a> are met,
 	that participant's seat becomes vacant at the next regularly scheduled election for that group.
