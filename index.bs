@@ -465,14 +465,15 @@ Expectations and Discipline</h5>
 
 	The [=CEO=] <em class="rfc2119">may</em> take disciplinary action,
 	including suspending or removing for cause
-	a participant in any group (including the [=AB=] and [=TAG=])
-	if serious and/or repeated violations occur,
+	any participant from any group (except [=elected groups=])
+	if serious and/or repeated violations,
 	such as failure to meet the requirements on individual behavior of
 	(a) this process
 	and in particular the Code of Conduct,
 	(b) their membership agreement, or
 	(c) applicable laws.
 	Refer to the <a href="https://www.w3.org/guide/process/suspension">Guidelines to suspend or remove participants from groups</a>.
+	See [[#AB-TAG-removal]] for removal from an [=elected group=].
 
 <h5 id="coi">
 Conflict of Interest Policy</h5>
@@ -1305,10 +1306,49 @@ Verifiable Random Selection Procedure</h5>
 			The incomplete terms are assigned in result order.
 	</ol>
 
+<h5 id="AB-TAG-removal">
+Removing AB or TAG members</h5>
+
+	Individual participants of the [=Advisory Board=] or the [=Technical Architecture Group=]
+	can be <dfn export lt="remove|removal">removed</dfn> from those groups
+	if they are found by their peers
+	to be grossly neglecting their duties
+	or acting in a way that seriously hampers the group's ability to function;
+	or if they are materially violating policies or other standards of behavior
+	(such as applicable laws or the <a href="https://www.w3.org/policies/code-of-conduct/#Reporting">Code of Conduct</a>),
+	or acting in a way that significantly impacts the safety or integrity
+	of W3C or its community.
+	Removal <em class=rfc2119>should</em> be a last resort,
+	after reasonable attempts at remediation have failed.
+
+	The [=AB=] or [=TAG=] <em class=rfc2119>must</em> hold an <i>in camera</i> hearing
+	on the potential [=removal=] of a participant
+	if requested by at least three of the participants in the group
+	or if requested by the [=Team=]
+	(which must provide rationale for such [[#discipline|disciplinary action]]).
+	After giving the individual in question
+	an opportunity to defend themselves,
+	a vote on the proposed [=removal=] is held by secret ballot.
+	If at least three quarters of the participants in the group,
+	excluding the individual who is the subject of such vote--
+	or two thirds, in the case of a [=Team=] request--
+	then vote in favor of the proposal,
+	the individual's seat on [=AB=] or [=TAG=] is [=vacated=] immediately.
+	The group must notify the [=AC=] of such a [=removal=] within one week.
+
+	Note: Removal from the [=AB=] or [=TAG=] does not imply removal from a convened [=Council=].
+
+	In extraordinary cases where the group refuses or is unable to act,
+	but the [=Team=] decides that removal is necessary to protect W3C or its community members,
+	the [=CEO=] <em class=rfc2119>may</em>
+	remove a participant of the [=AB=] or [=TAG=]
+	with the approval of the Board of Directors.
+
+
 <h5 id="AB-TAG-vacated">
 Elected Groups Vacated Seats</h5>
 
-	An [=Advisory Board=] or [=TAG=] participant's seat is vacated when:
+	An [=Advisory Board=] or [=TAG=] participant's seat is <dfn lt="vacated|vacant">vacated</dfn> when:
 
 	<ul>
 		<li>
@@ -1320,9 +1360,7 @@ Elected Groups Vacated Seats</h5>
 			or
 
 		<li>
-			the [=CEO=] dismisses the participant
-			for failing to meet the criteria in section <a href="#ParticipationCriteria"></a>,
-			or
+			the participant is [=removed=], or
 
 		<li>
 			their term ends.
